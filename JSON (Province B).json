@@ -1,0 +1,157 @@
+{
+"province": "Quebec",
+"regionCode": "QC",
+
+"vehicles": [
+{
+"VIN": "3VW2K7AJ5FM123456",
+"Make": "Volkswagen",
+"Model": "Jetta",
+"Year": 2015,
+"Color": "Silver",
+"Status": "Active",
+
+"registrations": [
+{
+"RegistrationID": 4,
+"RegistrationDate": "2021-06-12",
+"ExpirationDate": "2027-06-12",
+"RegistrationStatus": "Active",
+"owner": {
+"OwnerID": 3,
+"Fullname": "Celia Cruz",
+"Address": "220 Rue Saint-Jacques, Montreal, QC",
+"PhoneNumber": "514-555-0103",
+"DriverLicense": "QC-C3456-78901"
+}
+}
+],
+"theftReports": []
+},
+{
+"VIN": "2T1BURHE5JC123456",
+"Make": "Toyota",
+"Model": "Corolla",
+"Year": 2018,
+"Color": "Red",
+"Status": "Stolen",
+"registrations": [
+{
+"RegistrationID": 5,
+"RegistrationDate": "2022-09-18",
+"ExpirationDate": "2027-09-18",
+"RegistrationStatus": "Suspended",
+"owner": {
+"OwnerID": 4,
+"Fullname": "Mario Bros",
+"Address": "80 Rue Sherbrooke, Quebec City, QC",
+"PhoneNumber": "418-555-0104",
+"DriverLicense": "QC-D4567-89012"
+}
+}
+],
+"theftReports": [
+{
+"ReportID": 2,
+"DateReported": "2024-06-18",
+"ReportingAgency": "Montreal Police Service",
+"Status": "Under Investigation",
+"RecoveryDate": null,
+}
+]
+},
+{
+"VIN": "5YJ3E1EA7KF123456",
+"Make": "Tesla",
+"Model": "Model 3",
+"Year": 2019,
+"Color": "White",
+"Status": "Active",
+"registrations": [
+{
+"RegistrationID": 6,
+"RegistrationDate": "2023-11-05",
+"ExpirationDate": "2027-11-05",
+"RegistrationStatus": "Active",
+"owner": {
+"OwnerID": 8,
+"Fullname": "Don Omar",
+"Address": "320 Rue Sainte-Catherine, Montreal, QC",
+"PhoneNumber": "514-555-0108",
+"DriverLicense": "QC-H8901-23456"
+}
+},
+{
+"RegistrationID": 15,
+"RegistrationDate": "2020-11-05",
+"ExpirationDate": "2023-11-05",
+"RegistrationStatus": "Transferred",
+"owner": {
+"OwnerID": 3,
+"Fullname": "Celia Cruz",
+"Address": "220 Rue Saint-Jacques, Montreal, QC",
+"PhoneNumber": "514-555-0103",
+"DriverLicense": "QC-C3456-78901"
+}
+}
+],
+"theftReports": []
+},
+{
+"VIN": "2T3WFREV5JW123456",
+"Make": "Toyota",
+"Model": "RAV4",
+"Year": 2018,
+"Color": "Grey",
+"Status": "Stolen",
+"registrations": [
+{
+"RegistrationID": 12,
+"RegistrationDate": "2022-08-20",
+"ExpirationDate": "2027-08-20",
+"RegistrationStatus": "Active",
+"owner": {
+"OwnerID": 4,
+"Fullname": "Mario Bros",
+"Address": "80 Rue Sherbrooke, Quebec City, QC",
+"PhoneNumber": "418-555-0104",
+"DriverLicense": "QC-D4567-89012"
+}
+}
+],
+"theftReports": [
+{
+"ReportID": 4,
+"DateReported": "2025-11-15",
+"ReportingAgency": "Montreal Police Service",
+"Status": "Under Investigation",
+"RecoveryDate": null
+}
+]
+},
+{
+"VIN": "KMHLM4AG8NU123456",
+"Make": "Hyundai",
+"Model": "Elantra",
+"Year": 2022,
+"Color": "Silver",
+"Status": "Active",
+"registrations": [
+{
+"RegistrationID": 16,
+"RegistrationDate": "2024-06-15",
+"ExpirationDate": "2027-06-15",
+"RegistrationStatus": "Active",
+"owner": {
+"OwnerID": 3,
+"Fullname": "Celia Cruz",
+"Address": "220 Rue Saint-Jacques, Montreal, QC",
+"PhoneNumber": "514-555-0103",
+"DriverLicense": "QC-C3456-78901"
+}
+}
+],
+"theftReports": []
+}
+]
+}
